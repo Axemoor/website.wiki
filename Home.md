@@ -2,6 +2,8 @@ Welcome to the axemoor wiki!
 
 There isn't much here yet. We're still working on it.
 
+[Forking and Pull Request Policies](https://github.com/Cordelya/axemoor/wiki/Forking-and-Pull-Request-Policies)
+
 Each time the master branch is pushed to the production server, we will mark the event with a new release, as follows:
 
 Version numbers will use the following format: Major.minor. Depending on the type of release, you will advance the major or minor version number by one.
